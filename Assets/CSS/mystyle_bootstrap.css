@@ -391,5 +391,6 @@ button:focus-visible,
 .home-heading-group {
   display: flex;
   align-items: center; 
-  gap: 350px;           
+  gap: 400px;           
 }
+
