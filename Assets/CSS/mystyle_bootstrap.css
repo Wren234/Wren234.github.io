@@ -39,7 +39,7 @@ mystyle_bootstrap.css — Bootstrap 5.3 Website Theme Overrides
   --site-danger-rgb: 220, 53, 69; /* EDIT: RGB channels matching danger colour */
 
   /* Backgrounds and text */
-  --site-body-bg: #e5e8ff; /* EDIT: overall page background */
+  --site-body-bg: #DDDDF7; /* EDIT: overall page background */
   --site-surface: #ffffff; /* EDIT: cards, forms, modals and accordion backgrounds */
   --site-surface-muted: #d9ddfa; /* EDIT: shaded sections, card headers, dropdown hover and footer */
   --site-text: #000000; /* EDIT: default paragraph/body and table text */
@@ -394,3 +394,26 @@ button:focus-visible,
   gap: 400px;           
 }
 
+/* Make control buttons fully opaque at all times */
+.carousel-control-prev,
+.carousel-control-next {
+  opacity: 0.9;
+}
+
+.carousel-control-prev:hover,
+.carousel-control-next:hover,
+.carousel-control-prev:focus,
+.carousel-control-next:focus {
+  opacity: 1;
+}
+
+/* Add a dark, high-contrast circle behind the white SVG arrows */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: rgba(0, 0, 0, 0.85);
+  background-size: 60% 60%; /* Shrinks arrow slightly so it fits inside the circle */
+  border: 2px solid #ffffff; /* Ensures visibility even on pitch-black slides */
+  border-radius: 50%;
+  width: 3rem;
+  height: 3rem;
+}
