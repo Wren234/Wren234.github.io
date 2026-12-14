@@ -26,6 +26,7 @@ font-family: "Source Serif 4", serif;
   <link rel="stylesheet" href="Assets/CSS/mystyle_bootstrap.css">
 </head>
 <body>
+    <!-- Navbar section -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
     <section id="nav">
     <nav class="navbar navbar-expand-lg bg-body-tertiary">
@@ -58,17 +59,21 @@ font-family: "Source Serif 4", serif;
   </div>
 </nav>    
 </section> 
-<div id="home" class="home-heading-group">
+<!-- Home Section -->
+<div id="home" class="home-heading-group" class="site-section">
     <h1>Wren Colwell</h1>
   <img src="Assets/IMG_6750 (1).jpeg" style="border: 5px solid #74D656;" alt="Wren Colwell photo" width="400">
 </div>
 <img src="Assets/image-from-rawpixel-id-6713754-png.png"  alt="black flower drawing" width="400">
-<div id="about-me" style="border: 5px solid #D68156; padding-bottom: 100px; padding: 40px; width: 500px; background-color: #f9f9f9; margin: 0 auto;">
+<!-- About Me Section -->
+<div id="about-me" style="border: 5px solid #D68156; padding: 40px; width: 500px; background-color: #f9f9f9; margin: 0 auto;">
     <h2>About Me</h2>
   <p> I am a student at the McGill University School of Information Studies, currently working towards a MISt (Master of Information Studies) degree. I have a deep passion for libraries as institutions that help both organizations and our larger society work better for everyone. I have a particular interest in special libraries, having experience working with music, medical, business, and legal information. In the future, I hope to translate my experience into a career in legal or medical librarianship. Thank you so much for visiting my website, and please reach out if you have any questions or would like to connect!</p>
   <a class="btn btn-outline-primary" href="#contact-me">Contact Me</a>
 </div>
-<div id="education" class="table" style="padding-top: 100px; padding-bottom: 100px; width: 800px; margin: 0 auto;">
+<div class="site-section"></div>
+<!-- Education section (table) -->
+<div id="education" class="table"style="width: 800px; margin: 0 auto;">
     <h2>Education</h2>
     <table>
         <tr><th>Institution</th><th>Achievements</th></tr>
@@ -76,7 +81,9 @@ font-family: "Source Serif 4", serif;
         <tr><td>Smith College</td><td><p><strong>Bachelor of Arts in English Literature and Sociology</strong></p><p>GPA: 3.95</p><p>Winner of the Samuel Bowles Prize for the most distinguished paper written by a senior Sociology major.</p><p>Co-President of the creative writing club Writers' Flock</p><p>Notable courses: Sociology of Higher Education, Philosophy of Law</p></td></tr>
     </table>
 </div>
-<div class="accordion w-75 mx-auto" style="padding-bottom: 100px;" id="work-experience"> 
+<div class="site-section"></div>
+<!-- Work Experience Section (accordion) -->
+<div class="accordion w-75 mx-auto" id="work-experience"> 
     <h2>Work Experience</h2>
   <div class="accordion-item">
     <h2 class="accordion-header">
@@ -127,8 +134,9 @@ font-family: "Source Serif 4", serif;
     </div>
   </div>
 </div>
-<!-- Carousel, figured out my two original issues now, but on web the 2nd and 3rd slides are not displaying correctly -->
-<div id="featured-writing" class="carousel" style="padding-bottom: 100px; height: 800px; width: 960px; margin: 0 auto;">
+<div class="site-section"></div>
+<!-- Featured Writing Section (carousel) (figured out my two original issues now, but on web the 2nd and 3rd slides are not displaying correctly) -->
+<div id="featured-writing" class="carousel" style="height: 800px; width: 960px; margin: 0 auto;">
     <h2>Featured Writing</h2>
   <div class="carousel-indicators">
     <button type="button" data-bs-target="#featured-writing" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
@@ -155,10 +163,11 @@ font-family: "Source Serif 4", serif;
     <span >Next</span>
   </button>
 </div>
-<!-- carousel ends here -->
+<!-- carousel ends here, Contact Section Below -->
  <img src="Assets/image-from-rawpixel-id-6713754-png.png"  alt="black flower drawing reversed" width="400" style="padding-top: 70px; display: block; position: absolute; right: 0%; transform: scaleX(-1);">
-<div style="width: 470px; margin: 0 auto;">
-    <h2 id="contact-me" style="padding-top: 100px;">Contact Me</h2>
+<div class="site-section"></div>
+ <div style="width: 470px; margin: 0 auto;">
+    <h2 id="contact-me">Contact Me</h2>
     <form class="form-control" method="get">
         <label for="visitor-name">Your name:</label>
         <input type="text" id="visitor-name" name="visitor-name"></p>
